@@ -1,0 +1,29 @@
+{D:/Third semester/DLD lab/lab2/FullAdder_tb.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Third semester/DLD lab/lab2/FullAdder_tb.sv}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module FullAdder_tb
+
+Top level modules:
+	FullAdder_tb
+
+} {} {}} {D:/Third semester/DLD lab/lab2/Ripplecarry.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Third semester/DLD lab/lab2/Ripplecarry.sv}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module Ripplecarry
+
+Top level modules:
+	Ripplecarry
+
+} {} {}} {D:/Third semester/DLD lab/lab2/Ripplecarry_tb.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Third semester/DLD lab/lab2/Ripplecarry_tb.sv}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module Ripplecarry_tb
+
+Top level modules:
+	Ripplecarry_tb
+
+} {} {}} {D:/Third semester/DLD lab/lab2/FullAdder.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Third semester/DLD lab/lab2/FullAdder.sv}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module FullAdder
+
+Top level modules:
+	FullAdder
+
+} {} {}}
